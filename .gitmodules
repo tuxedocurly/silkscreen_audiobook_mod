@@ -1,0 +1,7 @@
+[submodule "crosspoint-reader"]
+	path = crosspoint-reader
+	url = https://github.com/tuxedocurly/crosspoint-reader.git
+	branch = silkscreen
+[submodule "silkscreen-pcb"]
+	path = silkscreen-pcb
+	url = https://github.com/iandchasse/silkscreen-pcb.git
